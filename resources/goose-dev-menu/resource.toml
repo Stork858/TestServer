@@ -1,0 +1,10 @@
+type = 'js'
+main = 'server/server.js'
+client-main = 'client/client.js'
+client-files = [
+    'client/*',
+    'client/html/index.html',
+    'client/html/noclip.html',
+    'client/html/script.js',
+]
+

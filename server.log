@@ -1,0 +1,310 @@
+[15:51:16] alt:V Server 16.4.24 (release)
+[15:51:16] Starting Jan Test Server on [::]:7788
+[15:51:22] Creating and archiving resources
+[15:51:22] Making resource goose-dev-menu
+[15:51:22] The resource goose-dev-menu is made
+[15:51:22] Making resource 2020umk
+[15:51:22][Warning] DLC resource name should start with lowercase letter
+[15:51:22] The resource 2020umk is made
+[15:51:22] Making resource bufsxun
+[15:51:22] The resource bufsxun is made
+[15:51:22] Making resource umkalamo
+[15:51:22] The resource umkalamo is made
+[15:51:22] Making resource vehicle-bloodlord
+[15:51:22] The resource vehicle-bloodlord is made
+[15:51:22] Making resource vehicle-boxge
+[15:51:23] The resource vehicle-boxge is made
+[15:51:23] Making resource vehicle-devilrunner
+[15:51:23] The resource vehicle-devilrunner is made
+[15:51:23] Making resource vehicle-emsdominator
+[15:51:24] The resource vehicle-emsdominator is made
+[15:51:24] Making resource vehicle-faggioge
+[15:51:24] The resource vehicle-faggioge is made
+[15:51:24] Making resource vehicle-gstvigzx4
+[15:51:24] The resource vehicle-gstvigzx4 is made
+[15:51:24] Making resource vehicle-longfinge
+[15:51:24] The resource vehicle-longfinge is made
+[15:51:24] Making resource vehicle-lowridedel
+[15:51:25] The resource vehicle-lowridedel is made
+[15:51:25] Making resource vehicle-lowridedel2
+[15:51:25] The resource vehicle-lowridedel2 is made
+[15:51:25] Making resource vehicle-poldom
+[15:51:26] The resource vehicle-poldom is made
+[15:51:26] Making resource vehicle-police-bravado-liverys
+[15:51:26] The resource vehicle-police-bravado-liverys is made
+[15:51:26] Making resource vehicle-police-dominators-liverys
+[15:51:26] The resource vehicle-police-dominators-liverys is made
+[15:51:26] Making resource vehicle-police-granger2-liverys
+[15:51:26] The resource vehicle-police-granger2-liverys is made
+[15:51:26] Making resource vehicle-police-mammatus
+[15:51:26] The resource vehicle-police-mammatus is made
+[15:51:26] Making resource vehicle-police-verus
+[15:51:27] The resource vehicle-police-verus is made
+[15:51:27] Making resource vehicle-police-verus-liverys
+[15:51:27] The resource vehicle-police-verus-liverys is made
+[15:51:27] Making resource vehicle-policem-bravado
+[15:51:27] The resource vehicle-policem-bravado is made
+[15:51:27] Making resource vehicle-policem-cvpi
+[15:51:27] The resource vehicle-policem-cvpi is made
+[15:51:27] Making resource vehicle-policem-dominators
+[15:51:27] The resource vehicle-policem-dominators is made
+[15:51:27] Making resource vehicle-policem-granger2
+[15:51:28] The resource vehicle-policem-granger2 is made
+[15:51:28] Making resource vehicle-policem-sandstorm
+[15:51:28] The resource vehicle-policem-sandstorm is made
+[15:51:28] Making resource vehicle-policem-scout
+[15:51:28] The resource vehicle-policem-scout is made
+[15:51:28] Making resource vehicle-policem-taurus
+[15:51:28] The resource vehicle-policem-taurus is made
+[15:51:28] Making resource vehicle-polices-bravado
+[15:51:28] The resource vehicle-polices-bravado is made
+[15:51:28] Making resource vehicle-polices-dominators
+[15:51:29] The resource vehicle-polices-dominators is made
+[15:51:29] Making resource vehicle-polices-drango
+[15:51:29] The resource vehicle-polices-drango is made
+[15:51:29] Making resource vehicle-polices-granger2
+[15:51:29] The resource vehicle-polices-granger2 is made
+[15:51:29] Making resource vehicle-polices-sandstorm
+[15:51:29] The resource vehicle-polices-sandstorm is made
+[15:51:29] Making resource vehicle-polices-scout
+[15:51:30] The resource vehicle-polices-scout is made
+[15:51:30] Making resource vehicle-polices-taurus
+[15:51:30] The resource vehicle-polices-taurus is made
+[15:51:30] Making resource vehicle-policeu-drango
+[15:51:30] The resource vehicle-policeu-drango is made
+[15:51:30] Making resource vehicle-policeu-dubsta22
+[15:51:31] The resource vehicle-policeu-dubsta22 is made
+[15:51:31] Making resource vehicle-policeu-schlagengt4
+[15:51:31] The resource vehicle-policeu-schlagengt4 is made
+[15:51:31] Making resource vehicle-rapidgt4
+[15:51:31] The resource vehicle-rapidgt4 is made
+[15:51:31] Making resource vehicle-schlagengt4
+[15:51:31] The resource vehicle-schlagengt4 is made
+[15:51:31] Making resource vehicle-sentinel5
+[15:51:33] The resource vehicle-sentinel5 is made
+[15:51:33] Making resource vehicle-streiter2
+[15:51:33] The resource vehicle-streiter2 is made
+[15:51:33] Making resource vehicle-tropicge
+[15:51:33] The resource vehicle-tropicge is made
+[15:51:33] Making resource vehicle-turismos
+[15:51:34] The resource vehicle-turismos is made
+[15:51:34] Making resource vehicle-vigero
+[15:51:34] The resource vehicle-vigero is made
+[15:51:34] Making resource vehicle-ziv-cvpi
+[15:51:35] The resource vehicle-ziv-cvpi is made
+[15:51:35] Making resource native-tuner-main
+[15:51:35] The resource native-tuner-main is made
+[15:51:35] Making resource script-speedmeter
+[15:51:36] The resource script-speedmeter is made
+[15:51:36] Creation and archiving resources completed
+[15:51:36] Starting resources
+[15:51:36] Loading resource goose-dev-menu
+[15:51:36] Loaded resource goose-dev-menu
+[15:51:36] Loading resource 2020umk
+[15:51:36] Loaded resource 2020umk
+[15:51:36] Loading resource bufsxun
+[15:51:36] Loaded resource bufsxun
+[15:51:36] Loading resource umkalamo
+[15:51:36] Loaded resource umkalamo
+[15:51:36] Loading resource vehicle-bloodlord
+[15:51:36] Loaded resource vehicle-bloodlord
+[15:51:36] Loading resource vehicle-boxge
+[15:51:36] Loaded resource vehicle-boxge
+[15:51:36] Loading resource vehicle-devilrunner
+[15:51:36] Loaded resource vehicle-devilrunner
+[15:51:36] Loading resource vehicle-emsdominator
+[15:51:36] Loaded resource vehicle-emsdominator
+[15:51:36] Loading resource vehicle-faggioge
+[15:51:36] Loaded resource vehicle-faggioge
+[15:51:36] Loading resource vehicle-gstvigzx4
+[15:51:36] Loaded resource vehicle-gstvigzx4
+[15:51:36] Loading resource vehicle-longfinge
+[15:51:36] Loaded resource vehicle-longfinge
+[15:51:36] Loading resource vehicle-lowridedel
+[15:51:36] Loaded resource vehicle-lowridedel
+[15:51:36] Loading resource vehicle-lowridedel2
+[15:51:36] Loaded resource vehicle-lowridedel2
+[15:51:36] Loading resource vehicle-poldom
+[15:51:36] Loaded resource vehicle-poldom
+[15:51:36] Loading resource vehicle-police-bravado-liverys
+[15:51:36] Loaded resource vehicle-police-bravado-liverys
+[15:51:36] Loading resource vehicle-police-dominators-liverys
+[15:51:36] Loaded resource vehicle-police-dominators-liverys
+[15:51:36] Loading resource vehicle-police-granger2-liverys
+[15:51:36] Loaded resource vehicle-police-granger2-liverys
+[15:51:36] Loading resource vehicle-police-mammatus
+[15:51:36] Loaded resource vehicle-police-mammatus
+[15:51:36] Loading resource vehicle-police-verus
+[15:51:36] Loaded resource vehicle-police-verus
+[15:51:36] Loading resource vehicle-police-verus-liverys
+[15:51:36] Loaded resource vehicle-police-verus-liverys
+[15:51:36] Loading resource vehicle-policem-bravado
+[15:51:36] Loaded resource vehicle-policem-bravado
+[15:51:36] Loading resource vehicle-policem-cvpi
+[15:51:36] Loaded resource vehicle-policem-cvpi
+[15:51:36] Loading resource vehicle-policem-dominators
+[15:51:36] Loaded resource vehicle-policem-dominators
+[15:51:36] Loading resource vehicle-policem-granger2
+[15:51:36] Loaded resource vehicle-policem-granger2
+[15:51:36] Loading resource vehicle-policem-sandstorm
+[15:51:36] Loaded resource vehicle-policem-sandstorm
+[15:51:36] Loading resource vehicle-policem-scout
+[15:51:36] Loaded resource vehicle-policem-scout
+[15:51:36] Loading resource vehicle-policem-taurus
+[15:51:36] Loaded resource vehicle-policem-taurus
+[15:51:36] Loading resource vehicle-polices-bravado
+[15:51:36] Loaded resource vehicle-polices-bravado
+[15:51:36] Loading resource vehicle-polices-dominators
+[15:51:36] Loaded resource vehicle-polices-dominators
+[15:51:36] Loading resource vehicle-polices-drango
+[15:51:36] Loaded resource vehicle-polices-drango
+[15:51:36] Loading resource vehicle-polices-granger2
+[15:51:36] Loaded resource vehicle-polices-granger2
+[15:51:36] Loading resource vehicle-polices-sandstorm
+[15:51:36] Loaded resource vehicle-polices-sandstorm
+[15:51:36] Loading resource vehicle-polices-scout
+[15:51:36] Loaded resource vehicle-polices-scout
+[15:51:36] Loading resource vehicle-polices-taurus
+[15:51:36] Loaded resource vehicle-polices-taurus
+[15:51:36] Loading resource vehicle-policeu-drango
+[15:51:36] Loaded resource vehicle-policeu-drango
+[15:51:36] Loading resource vehicle-policeu-dubsta22
+[15:51:36] Loaded resource vehicle-policeu-dubsta22
+[15:51:36] Loading resource vehicle-policeu-schlagengt4
+[15:51:36] Loaded resource vehicle-policeu-schlagengt4
+[15:51:36] Loading resource vehicle-rapidgt4
+[15:51:36] Loaded resource vehicle-rapidgt4
+[15:51:36] Loading resource vehicle-schlagengt4
+[15:51:36] Loaded resource vehicle-schlagengt4
+[15:51:36] Loading resource vehicle-sentinel5
+[15:51:36] Loaded resource vehicle-sentinel5
+[15:51:36] Loading resource vehicle-streiter2
+[15:51:36] Loaded resource vehicle-streiter2
+[15:51:36] Loading resource vehicle-tropicge
+[15:51:36] Loaded resource vehicle-tropicge
+[15:51:36] Loading resource vehicle-turismos
+[15:51:36] Loaded resource vehicle-turismos
+[15:51:36] Loading resource vehicle-vigero
+[15:51:36] Loaded resource vehicle-vigero
+[15:51:36] Loading resource vehicle-ziv-cvpi
+[15:51:36] Loaded resource vehicle-ziv-cvpi
+[15:51:36] Loading resource native-tuner-main
+[15:51:36] Loaded resource native-tuner-main
+[15:51:36] Loading resource script-speedmeter
+[15:51:36] Loaded resource script-speedmeter
+[15:51:36] Start of resources is completed
+[15:51:36] Required server permissions:
+[15:51:36] Optional server permissions:
+[15:51:36] Starting HTTP server on [::]:7788
+[15:51:36] Main thread started (ThreadId: 34372)
+[15:51:36] EntityStreamer thread started (ThreadId: 111568)
+[15:51:36] SyncSend thread started (ThreadId: 110480)
+[15:51:36] SyncSend thread started (ThreadId: 110488)
+[15:51:36] SyncSend thread started (ThreadId: 110504)
+[15:51:36] SyncSend thread started (ThreadId: 110496)
+[15:51:36] SyncSend thread started (ThreadId: 110508)
+[15:51:36] SyncSend thread started (ThreadId: 110292)
+[15:51:36] SyncSend thread started (ThreadId: 110528)
+[15:51:36] SyncSend thread started (ThreadId: 110560)
+[15:51:36] SyncReceive thread started (ThreadId: 111136)
+[15:51:36] SyncReceive thread started (ThreadId: 16020)
+[15:51:36] NetworkWorker #1 thread started (ThreadId: 109772)
+[15:51:36] SyncReceive thread started (ThreadId: 104528)
+[15:51:36] SyncReceive thread started (ThreadId: 110568)
+[15:51:36] Console thread started (ThreadId: 97236)
+[15:51:36] Server started
+[15:53:12] Stopping resource bufsxun
+[15:53:12] Stopped resource bufsxun
+[15:53:12] Stopping resource vehicle-policem-dominators
+[15:53:12] Stopped resource vehicle-policem-dominators
+[15:53:12] Stopping resource goose-dev-menu
+[15:53:12] Stopped resource goose-dev-menu
+[15:53:12] Stopping resource vehicle-ziv-cvpi
+[15:53:12] Stopped resource vehicle-ziv-cvpi
+[15:53:12] Stopping resource vehicle-emsdominator
+[15:53:12] Stopped resource vehicle-emsdominator
+[15:53:12] Stopping resource vehicle-vigero
+[15:53:12] Stopped resource vehicle-vigero
+[15:53:12] Stopping resource 2020umk
+[15:53:12] Stopped resource 2020umk
+[15:53:12] Stopping resource umkalamo
+[15:53:12] Stopped resource umkalamo
+[15:53:12] Stopping resource vehicle-policem-sandstorm
+[15:53:12] Stopped resource vehicle-policem-sandstorm
+[15:53:12] Stopping resource vehicle-bloodlord
+[15:53:12] Stopped resource vehicle-bloodlord
+[15:53:12] Stopping resource vehicle-boxge
+[15:53:12] Stopped resource vehicle-boxge
+[15:53:12] Stopping resource vehicle-devilrunner
+[15:53:12] Stopped resource vehicle-devilrunner
+[15:53:12] Stopping resource vehicle-policem-bravado
+[15:53:12] Stopped resource vehicle-policem-bravado
+[15:53:12] Stopping resource vehicle-faggioge
+[15:53:12] Stopped resource vehicle-faggioge
+[15:53:12] Stopping resource vehicle-streiter2
+[15:53:12] Stopped resource vehicle-streiter2
+[15:53:12] Stopping resource vehicle-police-verus
+[15:53:12] Stopped resource vehicle-police-verus
+[15:53:12] Stopping resource vehicle-gstvigzx4
+[15:53:12] Stopped resource vehicle-gstvigzx4
+[15:53:12] Stopping resource vehicle-longfinge
+[15:53:12] Stopped resource vehicle-longfinge
+[15:53:12] Stopping resource vehicle-lowridedel
+[15:53:12] Stopped resource vehicle-lowridedel
+[15:53:12] Stopping resource vehicle-lowridedel2
+[15:53:12] Stopped resource vehicle-lowridedel2
+[15:53:12] Stopping resource vehicle-poldom
+[15:53:12] Stopped resource vehicle-poldom
+[15:53:12] Stopping resource vehicle-police-bravado-liverys
+[15:53:12] Stopped resource vehicle-police-bravado-liverys
+[15:53:12] Stopping resource vehicle-polices-granger2
+[15:53:12] Stopped resource vehicle-polices-granger2
+[15:53:12] Stopping resource vehicle-police-dominators-liverys
+[15:53:12] Stopped resource vehicle-police-dominators-liverys
+[15:53:12] Stopping resource vehicle-policem-scout
+[15:53:12] Stopped resource vehicle-policem-scout
+[15:53:12] Stopping resource vehicle-police-granger2-liverys
+[15:53:12] Stopped resource vehicle-police-granger2-liverys
+[15:53:12] Stopping resource vehicle-police-mammatus
+[15:53:12] Stopped resource vehicle-police-mammatus
+[15:53:12] Stopping resource vehicle-police-verus-liverys
+[15:53:12] Stopped resource vehicle-police-verus-liverys
+[15:53:12] Stopping resource vehicle-policem-cvpi
+[15:53:12] Stopped resource vehicle-policem-cvpi
+[15:53:12] Stopping resource vehicle-policem-granger2
+[15:53:12] Stopped resource vehicle-policem-granger2
+[15:53:12] Stopping resource vehicle-policem-taurus
+[15:53:12] Stopped resource vehicle-policem-taurus
+[15:53:12] Stopping resource vehicle-polices-bravado
+[15:53:12] Stopped resource vehicle-polices-bravado
+[15:53:12] Stopping resource vehicle-polices-dominators
+[15:53:12] Stopped resource vehicle-polices-dominators
+[15:53:12] Stopping resource vehicle-polices-drango
+[15:53:12] Stopped resource vehicle-polices-drango
+[15:53:12] Stopping resource vehicle-polices-sandstorm
+[15:53:12] Stopped resource vehicle-polices-sandstorm
+[15:53:12] Stopping resource vehicle-polices-scout
+[15:53:12] Stopped resource vehicle-polices-scout
+[15:53:12] Stopping resource vehicle-polices-taurus
+[15:53:12] Stopped resource vehicle-polices-taurus
+[15:53:12] Stopping resource vehicle-policeu-drango
+[15:53:12] Stopped resource vehicle-policeu-drango
+[15:53:12] Stopping resource vehicle-policeu-dubsta22
+[15:53:12] Stopped resource vehicle-policeu-dubsta22
+[15:53:12] Stopping resource vehicle-policeu-schlagengt4
+[15:53:12] Stopped resource vehicle-policeu-schlagengt4
+[15:53:12] Stopping resource vehicle-rapidgt4
+[15:53:12] Stopped resource vehicle-rapidgt4
+[15:53:12] Stopping resource vehicle-schlagengt4
+[15:53:12] Stopped resource vehicle-schlagengt4
+[15:53:12] Stopping resource vehicle-sentinel5
+[15:53:12] Stopped resource vehicle-sentinel5
+[15:53:12] Stopping resource vehicle-tropicge
+[15:53:12] Stopped resource vehicle-tropicge
+[15:53:12] Stopping resource vehicle-turismos
+[15:53:12] Stopped resource vehicle-turismos
+[15:53:12] Stopping resource native-tuner-main
+[15:53:12] Stopped resource native-tuner-main
+[15:53:12] Stopping resource script-speedmeter
+[15:53:12] Stopped resource script-speedmeter
+[15:53:12] Server shutdown

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoClip Info</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: transparent;
+            color: #fff;
+            display: flex;
+            justify-content: flex-end;
+            align-items: top;
+        }
+
+        #noclipOverlay {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: linear-gradient(180deg, rgba(75, 75, 75, 0.9), rgba(58, 163, 158, 0.8));
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            color: #fff;
+            padding: 0.75rem 1.2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            font-size: 1rem;
+            font-weight: bold;
+            z-index: 999;
+            transition: opacity 0.3s ease;
+            display: block;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div id="noclipOverlay">😶‍🌫️ NoClip aktiv</div>
+    
+    <script>
+        alt.on('toggleNoclipOverlay', (enabled) => {
+            const overlay = document.getElementById('noclipOverlay');
+            overlay.style.display = enabled ? 'block' : 'none';
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+files = [ 'stream/assets/*', 'stream/mods/*' ]
+
+[meta]
+'stream/carcols.meta' = 'CARCOLS_FILE'
+'stream/handling.meta' = 'HANDLING_FILE'
+'stream/carvariations.meta' = 'VEHICLE_VARIATION_FILE'
+'stream/vehicles.meta' = 'VEHICLE_METADATA_FILE'
+'stream/audio/sfx/dlc_policeu-drango' = 'AUDIO_WAVEPACK'
+'stream/audio/policeu-drango_sounds.dat' = 'AUDIO_SOUNDDATA'
+'stream/audio/policeu-drango_game.dat' = 'AUDIO_GAMEDATA'
